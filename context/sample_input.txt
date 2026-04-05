@@ -1,0 +1,19 @@
+Hi AMZ Prep team,
+
+Could you please provide a freight quote for a new shipment? 
+
+Here are the details:
+- Origin: Toronto, ON (M5V 2H1)
+- Destination: Austin, TX (78701)
+- Cargo: 2 pallets of electronics
+- Total Weight: 850 lbs
+- Dimensions: 48x48x60 inches per pallet
+- Freight Class: 100
+- Hazmat: No
+- Accessorials required: Liftgate at delivery
+- Required Pickup Date: Next Wednesday
+
+My account is under Customer B. Please let me know the best rate.
+
+Thanks,
+Jason

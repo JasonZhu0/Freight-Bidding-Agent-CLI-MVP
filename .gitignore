@@ -1,0 +1,19 @@
+# Secrets — never commit (contains API keys)
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Personal / local docs (not for public repo)
+Other_Docs/
+
+# Large local artifacts (remove these lines if you want them in the repo)
+*.mp4
+*.7z
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
